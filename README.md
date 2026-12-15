@@ -4,20 +4,18 @@ Situs company profile statis untuk **PT Karya Kokoh Nusantara**, perusahaan kont
 
 - **Repo:** <https://github.com/kaazka45-techh/profil-kontraktor>
 - **Live:** <https://kaazka45-techh.github.io/profil-kontraktor/>
-- **Teknologi:** HTML5, CSS3, dan JavaScript vanilla tanpa build tool atau dependensi server, sehingga bisa langsung dihosting di GitHub Pages.
-
 ## Halaman
 
 | Halaman | File | Ringkasan |
 | --- | --- | --- |
-| Beranda | `index.html` | Hero, layanan, keunggulan, proses kerja, portofolio, testimoni, dan CTA |
-| Tentang | `tentang.html` | Profil perusahaan, nilai, perjalanan, tim, dan sertifikasi |
-| Layanan | `layanan.html` | Enam layanan dengan detail lingkup pekerjaan dan alur konsultasi |
-| Blog | `blog.html` | Daftar artikel dari `data/blog.json` dengan pencarian dan filter kategori |
-| Detail artikel | `artikel.html?slug=...` | Isi artikel, metadata dinamis, artikel terkait, dan JSON-LD BlogPosting |
-| Kontak | `kontak.html` | Alamat dan kontak fiktif, Google Maps embed tanpa API key, serta form demo |
-| Panel Admin | `admin.html` | CMS statis untuk CRUD artikel (mode demo lokal / GitHub Contents API) |
-| 404 | `404.html` | Halaman galat untuk path yang tidak ditemukan di GitHub Pages |
+| Beranda | `index.html` | Hero, layanan, keunggulan, proses kerja, portofolio, testimoni, dan CTA 
+| Tentang | `tentang.html` | Profil perusahaan, nilai, perjalanan, tim, dan sertifikasi 
+| Layanan | `layanan.html` | Enam layanan dengan detail lingkup pekerjaan dan alur konsultasi 
+| Blog | `blog.html` | Daftar artikel dari `data/blog.json` dengan pencarian dan filter kategori 
+| Detail artikel | `artikel.html?slug=...` | Isi artikel, metadata dinamis, artikel terkait
+| Kontak | `kontak.html` | Alamat dan kontak fiktif
+| Panel Admin | `admin.html` | CMS statis untuk CRUD artikel (mode demo lokal / GitHub Contents API) 
+| 404 | `404.html` | Halaman galat untuk path yang tidak ditemukan di GitHub Pages 
 
 Semua halaman publik memakai path relatif (`assets/...`, `data/blog.json`) agar tetap berjalan pada subpath GitHub Pages `/profil-kontraktor/`. `404.html` memakai path absolut `/profil-kontraktor/...` karena dapat disajikan dari path bersarang.
 
