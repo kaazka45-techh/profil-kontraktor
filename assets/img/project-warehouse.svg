@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="wareTitle wareDesc">
+  <title id="wareTitle">Gudang logistik baja</title>
+  <desc id="wareDesc">Ilustrasi bangunan gudang dengan rangka baja, pintu utama besar, dan truk pengangkut.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#184552"/>
+      <stop offset=".72" stop-color="#5e969d"/>
+      <stop offset="1" stop-color="#f0c47c"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#255e6c"/>
+      <stop offset="1" stop-color="#163f4c"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5b04f"/>
+      <stop offset="1" stop-color="#d88a1d"/>
+    </linearGradient>
+    <pattern id="ribs" width="26" height="20" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="13" height="20" fill="#215465"/>
+      <rect x="13" y="0" width="13" height="20" fill="#1b4858"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="128" cy="104" r="46" fill="#f7bd63" fill-opacity=".92"/>
+  <circle cx="128" cy="104" r="82" fill="#f0a23b" fill-opacity=".16"/>
+  <path d="M0 344h800v156H0z" fill="#cfc8ba"/>
+  <path d="M0 398h800" stroke="#b4ac9d" stroke-width="3" stroke-dasharray="32 22"/>
+
+  <!-- Atap dan badan gudang -->
+  <polygon points="116,196 400,72 684,196" fill="#13232c"/>
+  <polygon points="154,192 400,88 646,192" fill="none" stroke="#f0a23b" stroke-opacity=".55" stroke-width="3"/>
+  <rect x="140" y="196" width="520" height="194" fill="url(#ribs)"/>
+  <rect x="140" y="196" width="520" height="194" fill="#0d2a35" fill-opacity=".26"/>
+  <g stroke="#0e2d3a" stroke-width="5">
+    <path d="M140 196v194M238 196v194M332 196v194M470 196v194M568 196v194M660 196v194"/>
+    <path d="M140 238h520M140 298h520M140 354h520"/>
+  </g>
+  <rect x="140" y="380" width="520" height="16" fill="#0e2d3a"/>
+
+  <!-- Pintu utama -->
+  <rect x="300" y="268" width="186" height="122" rx="3" fill="#0e2d3a"/>
+  <rect x="310" y="278" width="166" height="112" fill="url(#door)"/>
+  <g stroke="#9a5c0c" stroke-width="3" opacity=".6">
+    <path d="M310 300h166M310 322h166M310 344h166M310 366h166"/>
+  </g>
+  <rect x="388" y="278" width="10" height="112" fill="#0e2d3a" fill-opacity=".45"/>
+  <rect x="286" y="256" width="214" height="18" rx="4" fill="#f0a23b"/>
+  <rect x="272" y="390" width="242" height="10" rx="3" fill="#7f7769"/>
+
+  <!-- Jendela kecil -->
+  <g fill="#f4c67c" fill-opacity=".88">
+    <rect x="168" y="222" width="42" height="26" rx="3"/>
+    <rect x="368" y="222" width="50" height="26" rx="3"/>
+    <rect x="588" y="222" width="42" height="26" rx="3"/>
+  </g>
+  <g stroke="#0e2d3a" stroke-width="3">
+    <path d="M189 222v26M393 222v26M609 222v26"/>
+  </g>
+
+  <!-- Truk kontainer -->
+  <g>
+    <rect x="520" y="322" width="224" height="92" rx="6" fill="#fbf9f5"/>
+    <rect x="552" y="334" width="162" height="64" rx="4" fill="#1c4b5b"/>
+    <rect x="560" y="342" width="44" height="20" rx="2" fill="#f0a23b"/>
+    <rect x="610" y="342" width="44" height="20" rx="2" fill="#f0a23b"/>
+    <rect x="660" y="342" width="44" height="20" rx="2" fill="#f0a23b"/>
+    <path d="M552 370h162M552 382h162" stroke="#ffffff" stroke-opacity=".3" stroke-width="3"/>
+    <path d="M520 360h-48l-30 24v30h36v-28h42z" fill="#e9e4db"/>
+    <rect x="474" y="376" width="28" height="20" rx="3" fill="#2b6572"/>
+    <circle cx="478" cy="422" r="16" fill="#13232c"/>
+    <circle cx="478" cy="422" r="6" fill="#d7d2c8"/>
+    <circle cx="608" cy="422" r="16" fill="#13232c"/>
+    <circle cx="608" cy="422" r="6" fill="#d7d2c8"/>
+    <circle cx="696" cy="422" r="16" fill="#13232c"/>
+    <circle cx="696" cy="422" r="6" fill="#d7d2c8"/>
+  </g>
+
+  <!-- Tumpukan material -->
+  <g>
+    <rect x="62" y="356" width="62" height="50" rx="4" fill="#c78221"/>
+    <path d="M62 374h62M62 392h62M82 356v50M104 356v50" stroke="#8f5605" stroke-width="3" opacity=".55"/>
+    <rect x="78" y="322" width="46" height="34" rx="4" fill="#e29b32"/>
+    <path d="M78 338h46M100 322v34" stroke="#8f5605" stroke-width="3" opacity=".55"/>
+  </g>
+  <g>
+    <polygon points="690,442 760,442 742,368 690,368" fill="#f0a23b"/>
+    <path d="M696 424l28-40M716 436l34-48" stroke="#fff3dd" stroke-width="9"/>
+  </g>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="kontraktorTitle kontraktorDesc">
+  <title id="kontraktorTitle">Memilih kontraktor yang tepat</title>
+  <desc id="kontraktorDesc">Ilustrasi meja kerja dengan helm proyek, papan ceklis, gulungan gambar, dan alat ukur.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#174350"/>
+      <stop offset="1" stop-color="#0e2d3a"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7bd63"/>
+      <stop offset="1" stop-color="#e8941f"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef2ef"/>
+    </linearGradient>
+    <pattern id="blueprint" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#blueprint)"/>
+  <circle cx="688" cy="82" r="120" fill="#f0a23b" fill-opacity=".1"/>
+
+  <!-- Gulungan blueprint -->
+  <g transform="rotate(-9 198 254)">
+    <rect x="78" y="186" width="262" height="150" rx="8" fill="#2f7a8a"/>
+    <rect x="78" y="186" width="262" height="150" rx="8" fill="url(#blueprint)"/>
+    <g fill="none" stroke="#d9eef0" stroke-width="4">
+      <rect x="108" y="216" width="92" height="76" rx="4"/>
+      <path d="M200 238h96v76h-96M108 254h92M154 216v76M246 276h50"/>
+    </g>
+    <rect x="64" y="182" width="22" height="158" rx="10" fill="#9bc7c9"/>
+    <ellipse cx="64" cy="261" rx="8" ry="79" fill="#bfe0e0"/>
+  </g>
+
+  <!-- Papan ceklis -->
+  <g transform="rotate(4 500 214)">
+    <rect x="382" y="64" width="238" height="316" rx="16" fill="url(#paper)" stroke="#d8e1dd" stroke-width="3"/>
+    <rect x="456" y="48" width="90" height="34" rx="12" fill="#f0a23b"/>
+    <circle cx="501" cy="62" r="7" fill="#13232c"/>
+    <rect x="414" y="104" width="118" height="13" rx="6" fill="#13232c"/>
+    <g>
+      <circle cx="428" cy="154" r="14" fill="#1c4b5b"/>
+      <path d="M421 154l5 5 9-11" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="454" y="144" width="134" height="8" rx="4" fill="#9fb0ae"/>
+      <rect x="454" y="158" width="88" height="6" rx="3" fill="#c9d2cf"/>
+
+      <circle cx="428" cy="204" r="14" fill="#1c4b5b"/>
+      <path d="M421 204l5 5 9-11" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="454" y="194" width="122" height="8" rx="4" fill="#9fb0ae"/>
+      <rect x="454" y="208" width="96" height="6" rx="3" fill="#c9d2cf"/>
+
+      <circle cx="428" cy="254" r="14" fill="#f0a23b"/>
+      <path d="M421 254l5 5 9-11" fill="none" stroke="#13232c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="454" y="244" width="140" height="8" rx="4" fill="#9fb0ae"/>
+      <rect x="454" y="258" width="82" height="6" rx="3" fill="#c9d2cf"/>
+
+      <circle cx="428" cy="304" r="14" fill="#1c4b5b"/>
+      <path d="M421 304l5 5 9-11" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="454" y="294" width="118" height="8" rx="4" fill="#9fb0ae"/>
+      <rect x="454" y="308" width="104" height="6" rx="3" fill="#c9d2cf"/>
+    </g>
+  </g>
+
+  <!-- Helm proyek -->
+  <g transform="rotate(-8 180 108)">
+    <path d="M86 134c0-48 38-84 88-84s88 36 88 84z" fill="url(#amber)"/>
+    <path d="M158 50h32v82h-32z" fill="#ffd38f" fill-opacity=".7"/>
+    <rect x="72" y="130" width="204" height="22" rx="11" fill="#f7bd63"/>
+    <rect x="86" y="152" width="176" height="12" rx="6" fill="#c97a12"/>
+    <path d="M122 78c16-20 38-30 68-30" fill="none" stroke="#fff0d2" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- Penggaris segitiga -->
+  <g transform="rotate(10 660 342)">
+    <polygon points="590,382 742,382 742,290" fill="#f7bd63" fill-opacity=".92"/>
+    <polygon points="624,366 710,366 710,316" fill="#13232c" fill-opacity=".82"/>
+    <g stroke="#13232c" stroke-width="3">
+      <path d="M658 382v-12M682 382v-18M706 382v-14M742 342h-14M742 314h-14"/>
+    </g>
+  </g>
+
+  <!-- Baut / alat kecil -->
+  <g fill="#d7e5e2">
+    <circle cx="330" cy="388" r="14"/>
+    <circle cx="366" cy="404" r="10"/>
+    <circle cx="306" cy="410" r="8"/>
+  </g>
+  <g fill="#0e2d3a">
+    <circle cx="330" cy="388" r="5"/>
+    <circle cx="366" cy="404" r="3.5"/>
+  </g>
+</svg>

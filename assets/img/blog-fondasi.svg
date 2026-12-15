@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="fondasiTitle fondasiDesc">
+  <title id="fondasiTitle">Potongan struktur pondasi bangunan</title>
+  <desc id="fondasiDesc">Ilustrasi lapisan tanah dengan pondasi telapak, tiang pancang, dan struktur kolom beton bertulang.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4efe9"/>
+      <stop offset="1" stop-color="#fbf5e8"/>
+    </linearGradient>
+    <pattern id="soil" width="44" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="3" fill="#d6b98f" fill-opacity=".45"/>
+      <circle cx="32" cy="22" r="2" fill="#d6b98f" fill-opacity=".35"/>
+    </pattern>
+    <pattern id="concrete" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="#c8d4d3"/>
+      <path d="M0 11h22M11 0v22" stroke="#aebdbb" stroke-width="1"/>
+    </pattern>
+    <pattern id="rebar" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 26L26 0M0 0l26 26" stroke="#b5772a" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <circle cx="688" cy="70" r="36" fill="#f7bd63"/>
+  <path d="M0 176h800v274H0z" fill="#8a6d4f"/>
+  <path d="M0 176h800v64H0z" fill="#a98862"/>
+  <path d="M0 240h800v210H0z" fill="#755a41"/>
+  <rect y="176" width="800" height="274" fill="url(#soil)"/>
+  <path d="M0 176h800" stroke="#5d957f" stroke-width="10"/>
+
+  <!-- Struktur di atas tanah -->
+  <g>
+    <rect x="332" y="62" width="68" height="114" fill="url(#concrete)" stroke="#13232c" stroke-width="4"/>
+    <rect x="324" y="48" width="84" height="20" rx="4" fill="#13232c"/>
+    <g stroke="#b5772a" stroke-width="4">
+      <path d="M346 72v104M362 72v104M378 72v104M390 72v104"/>
+    </g>
+    <path d="M272 176h188v26H272z" fill="#d7e2e0" stroke="#13232c" stroke-width="4"/>
+  </g>
+
+  <!-- Pondasi telapak -->
+  <g>
+    <path d="M236 202h260v48H336v40h-60v-40h-40z" fill="#d7e2e0" stroke="#13232c" stroke-width="4"/>
+    <rect x="248" y="214" width="236" height="26" fill="url(#rebar)" opacity=".7"/>
+    <rect x="288" y="250" width="52" height="62" fill="url(#rebar)" opacity=".75"/>
+  </g>
+
+  <!-- Tiang pancang kiri dan kanan -->
+  <g>
+    <rect x="194" y="250" width="42" height="174" rx="4" fill="url(#concrete)" stroke="#13232c" stroke-width="4"/>
+    <rect x="200" y="262" width="30" height="152" fill="url(#rebar)" opacity=".8"/>
+    <polygon points="194,424 236,424 215,444" fill="#13232c"/>
+
+    <rect x="490" y="250" width="42" height="174" rx="4" fill="url(#concrete)" stroke="#13232c" stroke-width="4"/>
+    <rect x="496" y="262" width="30" height="152" fill="url(#rebar)" opacity=".8"/>
+    <polygon points="490,424 532,424 511,444" fill="#13232c"/>
+  </g>
+
+  <!-- Garis ukur dan anotasi -->
+  <g stroke="#f7bd63" stroke-width="3" fill="none">
+    <path d="M586 202h62M648 202v68M586 270h62"/>
+    <path d="M640 202l10 10M640 270l10-10"/>
+  </g>
+  <rect x="588" y="160" width="116" height="30" rx="15" fill="#13232c"/>
+  <rect x="602" y="172" width="88" height="6" rx="3" fill="#f7bd63"/>
+
+  <!-- Lapisan batu dan pasir -->
+  <g>
+    <path d="M252 300l72-24 78 24 74-24 88 28-32 44-84-18-74 20-82-20-58 18z" fill="#5f7d86" opacity=".65"/>
+    <g fill="#9bb4b6" opacity=".65">
+      <circle cx="300" cy="304" r="13"/><circle cx="420" cy="318" r="18"/><circle cx="522" cy="300" r="11"/><circle cx="354" cy="342" r="9"/>
+    </g>
+  </g>
+
+  <!-- Pekerja dengan rompi -->
+  <g>
+    <circle cx="118" cy="132" r="16" fill="#cf9569"/>
+    <path d="M96 124c4-16 16-26 32-24 10 2 16 10 18 22-16-2-32 0-50 2z" fill="#f0a23b"/>
+    <path d="M96 176c2-22 14-36 32-36 16 0 26 14 28 36z" fill="#f0a23b"/>
+    <rect x="112" y="164" width="10" height="12" fill="#13232c"/>
+    <rect x="132" y="164" width="10" height="12" fill="#13232c"/>
+    <path d="M112 148c10 8 26 8 36 0" fill="none" stroke="#fbf9f5" stroke-width="5"/>
+    <rect x="148" y="160" width="52" height="8" rx="4" fill="#13232c"/>
+    <rect x="194" y="148" width="40" height="30" rx="4" fill="#1c4b5b"/>
+  </g>
+</svg>

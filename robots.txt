@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /profil-kontraktor/
+Disallow: /profil-kontraktor/admin.html
+
+Sitemap: https://kaazka45-techh.github.io/profil-kontraktor/sitemap.xml

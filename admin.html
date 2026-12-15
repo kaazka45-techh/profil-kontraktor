@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel Admin Blog — Kokoh Nusantara</title>
+  <meta name="description" content="Panel admin statis untuk menambah, mengubah, dan menghapus artikel blog Kokoh Nusantara melalui mode demo lokal atau GitHub Contents API.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://kaazka45-techh.github.io/profil-kontraktor/admin.html">
+  <meta name="theme-color" content="#13232c">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Kokoh Nusantara">
+  <meta property="og:title" content="Panel Admin Blog — Kokoh Nusantara">
+  <meta property="og:description" content="Kelola artikel blog Kokoh Nusantara dengan mode demo lokal atau koneksi GitHub.">
+  <meta property="og:url" content="https://kaazka45-techh.github.io/profil-kontraktor/admin.html">
+  <meta property="og:image" content="https://kaazka45-techh.github.io/profil-kontraktor/assets/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kokoh Nusantara — panel admin blog">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Panel Admin Blog — Kokoh Nusantara">
+  <meta name="twitter:description" content="Kelola artikel blog Kokoh Nusantara dengan mode demo lokal atau koneksi GitHub.">
+  <meta name="twitter:image" content="https://kaazka45-techh.github.io/profil-kontraktor/assets/img/og-cover.png">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Panel Admin Blog — Kokoh Nusantara",
+    "description": "Panel admin statis untuk mengelola artikel blog Kokoh Nusantara melalui mode demo lokal atau GitHub Contents API.",
+    "url": "https://kaazka45-techh.github.io/profil-kontraktor/admin.html",
+    "inLanguage": "id-ID",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Kokoh Nusantara",
+      "url": "https://kaazka45-techh.github.io/profil-kontraktor/"
+    }
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Kokoh Nusantara — Beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 20v-7h4v7M10 20V7h4v13M16 20V10h4v10M2 20h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-text"><strong>Kokoh Nusantara</strong><small>Kontraktor &amp; Renovasi</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="layanan.html">Layanan</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="kontak.html#form">Konsultasi Gratis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten">
+    <section class="admin-shell" aria-labelledby="admin-title">
+      <div class="container">
+        <div class="admin-head">
+          <p class="kicker">Panel Admin</p>
+          <h1 id="admin-title">Kelola Artikel Blog</h1>
+          <p>Panel ini berjalan sepenuhnya di browser. Gunakan <strong>mode demo lokal</strong> untuk mencoba CRUD tanpa mengubah repo, atau hubungkan ke GitHub untuk menyimpan perubahan langsung ke <code>data/blog.json</code>. Token GitHub hanya disimpan di memori tab ini dan tidak pernah ditulis ke kode atau penyimpanan browser.</p>
+        </div>
+
+        <div class="mode-bar">
+          <span class="badge" id="mode-badge"><span class="badge-dot" aria-hidden="true"></span><span id="mode-text">Belum terhubung</span></span>
+          <span class="badge">Target data: data/blog.json</span>
+        </div>
+
+        <div class="admin-grid">
+          <section class="admin-panel" aria-labelledby="koneksi-title">
+            <h2 id="koneksi-title">1. Pilih mode penyimpanan</h2>
+            <p>Mode demo lokal aktif otomatis saat halaman dibuka. Perubahan demo disimpan di localStorage browser ini. Untuk menyimpan ke repo, siapkan Personal Access Token (fine-grained) dengan izin <strong>Contents: Read and write</strong> pada repo tujuan.</p>
+            <form id="github-form" autocomplete="off">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="gh-owner">Owner GitHub</label>
+                  <input id="gh-owner" name="owner" type="text" value="kaazka45-techh" required spellcheck="false">
+                </div>
+                <div class="field">
+                  <label for="gh-repo">Nama repo</label>
+                  <input id="gh-repo" name="repo" type="text" value="profil-kontraktor" required spellcheck="false">
+                </div>
+                <div class="field">
+                  <label for="gh-branch">Branch</label>
+                  <input id="gh-branch" name="branch" type="text" value="main" required spellcheck="false">
+                </div>
+                <div class="field">
+                  <label for="gh-path">Path file JSON</label>
+                  <input id="gh-path" name="path" type="text" value="data/blog.json" required spellcheck="false">
+                </div>
+                <div class="field field-full">
+                  <label for="gh-token">GitHub Personal Access Token</label>
+                  <input id="gh-token" name="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_... atau ghp_..." required>
+                  <span class="field-hint">Token hanya disimpan di memori tab ini dan dihapus saat koneksi diputus atau halaman ditutup. Jangan gunakan token dengan izin berlebih dan jangan bagikan token kepada siapa pun.</span>
+                </div>
+              </div>
+              <div class="admin-actions">
+                <button class="btn btn-primary btn-sm" type="submit">Hubungkan ke GitHub</button>
+                <button class="btn btn-outline btn-sm" type="button" id="btn-demo">Gunakan Mode Demo Lokal</button>
+                <button class="btn btn-outline btn-sm" type="button" id="btn-disconnect" hidden>Putuskan Koneksi</button>
+                <button class="btn btn-outline btn-sm" type="button" id="btn-reset-demo">Reset Data Demo</button>
+              </div>
+            </form>
+            <div class="admin-message" id="connection-message" role="status" aria-live="polite"></div>
+            <ul class="admin-help">
+              <li>Mode demo: artikel disimpan di localStorage browser ini dan hanya terlihat di browser yang sama.</li>
+              <li>Mode GitHub: setiap simpan atau hapus artikel membuat commit ke branch yang dipilih. GitHub Pages biasanya diperbarui dalam 1–2 menit.</li>
+              <li>Jika muncul konflik SHA, muat ulang koneksi GitHub lalu ulangi perubahan terakhir.</li>
+            </ul>
+          </section>
+
+          <section class="admin-panel" aria-labelledby="daftar-title">
+            <div class="admin-subhead">
+              <h2 id="daftar-title">2. Daftar artikel</h2>
+              <button class="btn btn-primary btn-sm" type="button" id="btn-new-article">+ Artikel Baru</button>
+            </div>
+            <p id="article-count">0 artikel</p>
+            <ul class="admin-list" id="admin-article-list">
+              <li class="admin-item"><div class="admin-item-main"><strong>Memuat artikel...</strong></div></li>
+            </ul>
+          </section>
+
+          <section class="admin-panel" id="editor-panel" aria-labelledby="editor-title">
+            <h2 id="editor-title"><span id="editor-mode-label">Tambah artikel</span></h2>
+            <p>Lengkapi data artikel. Pisahkan paragraf dengan baris kosong, dan awali blok dengan <code>## </code> untuk membuat subjudul.</p>
+            <form id="article-form" novalidate>
+              <div class="editor-grid">
+                <div class="field">
+                  <label for="f-title">Judul artikel *</label>
+                  <input id="f-title" name="title" type="text" required placeholder="Contoh: Panduan Renovasi Atap">
+                </div>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="f-slug">Slug URL</label>
+                    <input id="f-slug" name="slug" type="text" spellcheck="false" placeholder="otomatis-dari-judul">
+                    <span class="field-hint">Huruf kecil, angka, dan tanda hubung. Terisi otomatis dari judul.</span>
+                  </div>
+                  <div class="field">
+                    <label for="f-category">Kategori *</label>
+                    <input id="f-category" name="category" type="text" list="category-options" required>
+                    <datalist id="category-options">
+                      <option value="Perencanaan"></option>
+                      <option value="Teknik Sipil"></option>
+                      <option value="Renovasi"></option>
+                      <option value="Tips"></option>
+                    </datalist>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="f-author">Penulis</label>
+                    <input id="f-author" name="author" type="text" value="Tim Redaksi">
+                  </div>
+                  <div class="field">
+                    <label for="f-date">Tanggal publikasi *</label>
+                    <input id="f-date" name="date" type="date" required>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="f-reading">Estimasi waktu baca (menit)</label>
+                    <input id="f-reading" name="reading" type="number" min="1" max="60" value="5">
+                  </div>
+                  <div class="field">
+                    <label for="f-cover">Gambar sampul (path atau URL) *</label>
+                    <input id="f-cover" name="cover" type="text" value="assets/img/blog-anggaran.svg" required spellcheck="false">
+                    <span class="field-hint">Awali dengan <code>assets/</code>, <code>https://</code>, atau <code>/</code>.</span>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="f-excerpt">Ringkasan *</label>
+                  <textarea id="f-excerpt" name="excerpt" rows="3" required maxlength="300" placeholder="Ringkasan singkat artikel untuk kartu blog dan meta description."></textarea>
+                  <span class="field-hint">Idealnya 120–160 karakter agar nyaman tampil di hasil pencarian.</span>
+                </div>
+                <div class="field">
+                  <label for="f-content">Isi artikel *</label>
+                  <textarea id="f-content" name="content" rows="12" required placeholder="Paragraf pembuka...&#10;&#10;## Subjudul&#10;&#10;Paragraf penjelasan..."></textarea>
+                  <span class="field-hint">Pisahkan setiap paragraf atau subjudul dengan satu baris kosong.</span>
+                </div>
+                <label class="checkbox-field" for="f-featured">
+                  <input id="f-featured" name="featured" type="checkbox">
+                  <span>Tandai sebagai artikel unggulan.</span>
+                </label>
+                <div class="editor-actions">
+                  <button class="btn btn-primary btn-sm" type="submit" id="btn-save-article">Simpan Artikel</button>
+                  <button class="btn btn-outline btn-sm" type="button" id="btn-cancel-edit">Batal</button>
+                  <button class="btn btn-danger btn-sm" type="button" id="btn-delete-article" hidden>Hapus Artikel</button>
+                </div>
+              </div>
+            </form>
+            <div class="admin-message" id="editor-message" role="status" aria-live="polite"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Kokoh Nusantara — Beranda">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 20v-7h4v7M10 20V7h4v13M16 20V10h4v10M2 20h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="brand-text"><strong>Kokoh Nusantara</strong><small>Kontraktor &amp; Renovasi</small></span>
+          </a>
+          <p>PT Karya Kokoh Nusantara adalah kontraktor konstruksi dan renovasi berbasis di Bandung yang berfokus pada mutu, keselamatan, dan keterbukaan biaya.</p>
+          <span class="footer-note">Situs contoh — perusahaan fiktif</span>
+        </div>
+        <div class="footer-col">
+          <h2>Jelajahi</h2>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="layanan.html">Layanan</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Layanan</h2>
+          <ul>
+            <li><a href="layanan.html#konstruksi-gedung">Konstruksi Gedung</a></li>
+            <li><a href="layanan.html#renovasi-interior">Renovasi &amp; Interior</a></li>
+            <li><a href="layanan.html#desain-build">Desain &amp; Build</a></li>
+            <li><a href="layanan.html#manajemen-proyek">Manajemen Proyek</a></li>
+            <li><a href="layanan.html#sipil-struktur">Sipil &amp; Struktur</a></li>
+            <li><a href="layanan.html#perawatan-bangunan">Perawatan Bangunan</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h2>Kontak</h2>
+          <ul>
+            <li><strong>Alamat</strong><span>Jl. Jenderal Sudirman No. 123, Bandung, Jawa Barat 40114</span></li>
+            <li><strong>Telepon</strong><a href="tel:+62225550123">+62 22 555 0123</a></li>
+            <li><strong>Email</strong><a href="mailto:halo@kokohnusantara.co.id">halo@kokohnusantara.co.id</a></li>
+            <li><strong>Jam kerja</strong><span>Senin–Jumat, 08.00–17.00 WIB</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> PT Karya Kokoh Nusantara. Semua hak dilindungi.</span>
+        <span><a href="admin.html">Panel Admin</a> · <a href="sitemap.xml">Sitemap</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/blog-store.js" defer></script>
+  <script src="assets/js/admin.js" defer></script>
+</body>
+</html>
