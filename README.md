@@ -17,8 +17,6 @@ Situs company profile statis untuk **PT Karya Kokoh Nusantara**, perusahaan kont
 | Panel Admin | `admin.html` | CMS statis untuk CRUD artikel (mode demo lokal / GitHub Contents API) 
 | 404 | `404.html` | Halaman galat untuk path yang tidak ditemukan di GitHub Pages 
 
-Semua halaman publik memakai path relatif (`assets/...`, `data/blog.json`) agar tetap berjalan pada subpath GitHub Pages `/profil-kontraktor/`. `404.html` memakai path absolut `/profil-kontraktor/...` karena dapat disajikan dari path bersarang.
-
 ## Struktur Folder
 
 ```text
